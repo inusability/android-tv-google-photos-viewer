@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#1A73E8</color>
+    <color name="primary_dark">#1557B0</color>
+    <color name="primary_light">#4285F4</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#34A853</color>
+    <color name="accent_light">#5BB974</color>
+    
+    <!-- Background Colors for TV (Dark theme optimized) -->
+    <color name="background">#0F0F0F</color>
+    <color name="background_elevated">#1A1A1A</color>
+    <color name="surface">#212121</color>
+    <color name="surface_variant">#2C2C2C</color>
+    
+    <!-- Text Colors (High contrast for TV) -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3B3B3</color>
+    <color name="text_disabled">#666666</color>
+    
+    <!-- Focus and Selection (Important for TV navigation) -->
+    <color name="focus_border">#FFFFFF</color>
+    <color name="focus_background">#1A73E8</color>
+    <color name="selected_overlay">#4D1A73E8</color>
+    
+    <!-- Status Colors -->
+    <color name="error">#EA4335</color>
+    <color name="success">#34A853</color>
+    <color name="warning">#FBBC04</color>
+    
+    <!-- Overlay Colors -->
+    <color name="scrim">#B3000000</color>
+    <color name="overlay_light">#33FFFFFF</color>
+    <color name="overlay_dark">#80000000</color>
+    
+    <!-- Divider -->
+    <color name="divider">#333333</color>
+    
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    
+    <!-- Black and White -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

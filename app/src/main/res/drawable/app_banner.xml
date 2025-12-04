@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M0,0h320v180h-320z"/>
+    
+    <!-- Icon circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,50m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"/>
+    
+    <!-- Camera icon simplified -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M150,45h20v10h-20z"/>
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M160,52m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+    
+    <!-- App name -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,120 L100,140 L220,140 L220,120 Z"/>
+</vector>
